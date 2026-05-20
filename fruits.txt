@@ -4,6 +4,6 @@ grapes
 orange
 榴莲
 西瓜
-黄瓜
+pear
 西葫芦
 芒果
