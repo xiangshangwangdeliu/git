@@ -4,4 +4,4 @@ grapes
 orange
 榴莲
 西瓜
-pear
+黄瓜
